@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<!--
+  广发证券 · 来宾电子手册 / GUEST HANDBOOK
+  ------------------------------------------------------------------
+  部署地址：https://gf-securities.github.io/Introduction/
+  这是 GitHub Pages 项目页，把以下文件按原目录结构上传到仓库根目录即可：
+      index.html
+      assets/            （css / js / img，页面样式与品牌素材）
+      qrcode/            （二维码图片与可打印扫码立牌）
+      .nojekyll          （避免 Jekyll 处理）
+  全部资源使用相对路径（./），无外部 CDN、无构建步骤、无字体依赖。
+  _tools/ 与 预览/ 为制作与检查用资料，不需要上传。
+
+  页面内容：公司及营业部简介、四大业务板块、营业部服务项目。
+  二维码 qrcode/qrcode*.png|svg 统一指向上述部署地址，均为黑白配色。
+  如部署地址变更，请运行 _tools/build_assets.py 重新生成二维码。
+  ------------------------------------------------------------------
+-->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF8F3">
+<meta name="description" content="广发证券广州马场路广发证券大厦营业部 · 来宾电子手册：公司简介、营业部简介、四大业务板块与营业部服务项目。">
+<title>来宾电子手册 · 广发证券广州马场路广发证券大厦营业部</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23C81623'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='19' fill='%23fff' font-family='serif'%3E%E5%B9%BF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+<header class="topbar" id="topbar">
+  <a class="topbar__brand" href="#top" aria-label="返回封面">
+    <img src="./assets/img/logo.png" alt="广发证券 GF SECURITIES">
+  </a>
+  <div class="topbar__title">
+    <span>来宾电子手册</span>
+    <span class="topbar__year">2026</span>
+  </div>
+  <nav class="topnav" aria-label="章节导航">
+    <a href="#about">关于广发</a>
+    <a href="#branch">营业部</a>
+    <a href="#business">四大板块</a>
+    <a href="#services">服务项目</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="打开目录" aria-expanded="false" aria-controls="drawer">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__inner">
+    <p class="drawer__label">目录 / CONTENTS</p>
+    <a href="#top"><em>00</em>封面</a>
+    <a href="#about"><em>01</em>关于广发</a>
+    <a href="#branch"><em>02</em>营业部</a>
+    <a href="#business"><em>03</em>四大业务板块</a>
+    <a href="#services"><em>04</em>营业部服务项目</a>
+    <div class="drawer__foot">来宾电子手册 · 2026</div>
+  </div>
+</div>
+<div class="drawer__scrim" id="drawerScrim"></div>
+
+<main>
+
+  <!-- 00 封面 -->
+  <section class="hero" id="top">
+    <div class="hero__wrap">
+      <div class="hero__text">
+        <p class="eyebrow">GF SECURITIES <span>/</span> GUEST HANDBOOK</p>
+        <div class="hero__year">二〇二六</div>
+        <h1 class="hero__title">广发证券</h1>
+        <p class="hero__sub">公司及营业部简介 · 主要业务与服务项目</p>
+        <div class="hero__rule"></div>
+        <p class="hero__note">供来宾按需了解，具体业务以广发证券官方最新发布为准。</p>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <img class="hero__horse" src="./assets/img/horse.png" alt="">
+        <div class="hero__yearmark"><b>2026</b><span>股票代码<br>000776.SZ &nbsp; 1776.HK</span></div>
+      </div>
+    </div>
+    <div class="hero__foot">
+      <span>广州市天河区马场路26号广发证券大厦</span>
+      <a href="#about" class="scroll-cue">向下浏览 <span aria-hidden="true">↓</span></a>
+    </div>
+    <img class="hero__skyline" src="./assets/img/skyline.png" alt="" aria-hidden="true">
+  </section>
+
+  <!-- 01 关于广发 -->
+  <section class="chapter" id="about">
+    <div class="chapter__head">
+      <span class="chapter__num">01</span>
+      <div class="chapter__heading">
+        <h2>关于广发</h2>
+        <p>ABOUT GF SECURITIES</p>
+      </div>
+    </div>
+
+    <p class="lead">广发证券成立于 <b>1991</b> 年，是国内首批综合类证券公司，先后于 2010 年和 2015 年在深圳证券交易所及香港联合交易所主板上市（股票代码：000776.SZ，1776.HK）。35 年来，公司坚持深耕大湾区、布局全国、拓展海外，全业务链布局完备，各项业务均衡发展，主要经营指标始终稳居行业前列，是中国资本市场最具影响力的证券公司之一。</p>
+
+    <p class="body-text">广发证券始终坚持「以客户为中心」导向，是专注于中国优质企业及众多有金融产品与服务需求的投资者、拥有行业领先创新能力的资本市场综合服务商。公司拥有投资银行、财富管理、交易及机构和投资管理四大业务板块，具有全业务牌照，能够满足企业、个人及机构投资者、金融机构及政府客户的多样化金融需求，为客户提供全生命周期、全业务链的综合金融服务，并在研究、资产管理、财富管理等多个核心业务领域形成了领先优势。</p>
+
+    <div class="twocol">
+      <div class="creed">
+        <span class="creed__tag">OUR MISSION</span>
+        <h3>我们的使命</h3>
+        <p>以价值创造成就金融报国之梦</p>
+      </div>
+      <div class="creed">
+        <span class="creed__tag">OUR VISION</span>
+        <h3>我们的愿景</h3>
+        <p>成为具有国际竞争力、品牌影响力和系统重要性的现代投资银行</p>
+      </div>
+    </div>
+
+    <figure class="building-figure">
+      <img src="./assets/img/building.png" alt="广发证券大厦线稿插画">
+      <figcaption>广发证券大厦</figcaption>
+    </figure>
+  </section>
+
+  <!-- 02 营业部 -->
+  <section class="chapter chapter--dark" id="branch">
+    <div class="chapter__head chapter__head--light">
+      <span class="chapter__num">02</span>
+      <div class="chapter__heading">
+        <h2 class="branch__title">广发证券广州马场路广发证券大厦营业部</h2>
+        <p>THE BRANCH</p>
+      </div>
+    </div>
+
+    <div class="branch__body">
+      <p class="branch__intro">主要面向上市公司、银行、信托、私募、公募等机构客户与高净值个人客户，提供涵盖机构柜台、财富管理、资产托管、融资融券、大宗交易、产品定制等方面的综合化服务。办公地点为广州市天河区广发证券总部大厦。</p>
+    </div>
+
+    <div class="honors">
+      <div class="honors__label">营业部荣誉 <span>HONORS</span></div>
+      <div class="honor"><span class="honor__year">2022</span><p>中国证券业二十强证券营业部君鼎奖</p></div>
+      <div class="honor"><span class="honor__year">2025</span><p>证券公司金牛奖 · 金牛营业部</p></div>
+    </div>
+  </section>
+
+  <!-- 03 四大业务板块 -->
+  <section class="chapter" id="business">
+    <div class="chapter__head">
+      <span class="chapter__num">03</span>
+      <div class="chapter__heading">
+        <h2>四大业务板块</h2>
+        <p>FOUR BUSINESS LINES</p>
+      </div>
+    </div>
+
+    <p class="section-intro">公司拥有投资银行、财富管理、交易及机构和投资管理四大业务板块，具有全业务牌照，能够为企业、个人及机构投资者、金融机构及政府客户提供全生命周期、全业务链的综合金融服务。</p>
+
+    <div class="pillars">
+      <article class="pillar">
+        <div class="pillar__top"><span class="pillar__no">Ⅰ</span><span class="pillar__en">INVESTMENT BANKING</span></div>
+        <h3>投资银行</h3>
+        <p class="pillar__desc">坚持高质量发展理念，践行国家战略、提升服务实体经济质效，专注于为客户提供全链条、专业化的综合金融服务。</p>
+        <div class="pillar__tags"><span>股权融资</span><span>债券融资</span><span>并购重组</span><span>资产证券化</span><span>新三板 &amp; 北交所</span></div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__top"><span class="pillar__no">Ⅱ</span><span class="pillar__en">WEALTH MANAGEMENT</span></div>
+        <h3>财富管理</h3>
+        <p class="pillar__desc">依托遍布全国的分支机构与数智一体化的互联网金融平台，为各类客户提供涵盖交易服务、投资理财、财富配置等全方位、个性化解决方案。</p>
+        <div class="pillar__tags"><span>交易服务</span><span>投资理财</span><span>财富配置</span><span>投资顾问</span><span>易淘金 App</span></div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__top"><span class="pillar__no">Ⅲ</span><span class="pillar__en">TRADING &amp; INSTITUTIONAL</span></div>
+        <h3>交易及机构</h3>
+        <p class="pillar__desc">发展研究中心为国内外机构投资者提供全球市场研究服务，涵盖宏观经济、策略研究、固定收益、金融工程、行业与上市公司研究等领域。</p>
+        <div class="pillar__tags"><span>研究服务</span><span>发展研究中心</span><span>产业研究院</span><span>机构客户覆盖</span></div>
+      </article>
+
+      <article class="pillar">
+        <div class="pillar__top"><span class="pillar__no">Ⅳ</span><span class="pillar__en">INVESTMENT MANAGEMENT</span></div>
+        <h3>投资管理</h3>
+        <p class="pillar__desc">公司在研究、资产管理、财富管理等多个核心业务领域形成了领先优势；截至2025年末，旗下拥有广发证券资产管理（广东）有限公司等全资子公司，控股广发基金管理有限公司，参股易方达基金管理有限公司。</p>
+        <div class="pillar__tags"><span>资产管理</span><span>广发资管</span><span>广发基金（控股）</span><span>易方达基金（参股）</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 服务项目 -->
+  <section class="chapter chapter--tint" id="services">
+    <div class="chapter__head">
+      <span class="chapter__num">04</span>
+      <div class="chapter__heading">
+        <h2>营业部服务项目</h2>
+        <p>SERVICES AT THIS BRANCH</p>
+      </div>
+    </div>
+
+    <p class="section-intro">营业部主要面向上市公司、银行、信托、私募、公募等机构客户与高净值个人客户，提供以下综合化服务。</p>
+
+    <div class="service-grid">
+      <div class="service"><span class="service__no">01</span><span class="service__mark" aria-hidden="true"></span><h3>机构柜台</h3></div>
+      <div class="service"><span class="service__no">02</span><span class="service__mark" aria-hidden="true"></span><h3>财富管理</h3></div>
+      <div class="service"><span class="service__no">03</span><span class="service__mark" aria-hidden="true"></span><h3>资产托管</h3></div>
+      <div class="service"><span class="service__no">04</span><span class="service__mark" aria-hidden="true"></span><h3>融资融券</h3></div>
+      <div class="service"><span class="service__no">05</span><span class="service__mark" aria-hidden="true"></span><h3>大宗交易</h3></div>
+      <div class="service"><span class="service__no">06</span><span class="service__mark" aria-hidden="true"></span><h3>产品定制</h3></div>
+    </div>
+
+    <div class="service-note">
+      <span>办理咨询</span>
+      <p>以上项目的具体办理条件、材料与流程，请向营业部现场咨询，以官方最新规定为准。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <img src="./assets/img/logo.png" alt="广发证券 GF SECURITIES">
+    <div class="footer__title">
+      <p>广发证券广州马场路广发证券大厦营业部</p>
+      <span>来宾电子手册 · 2026</span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>本手册为来宾查阅用途，不构成投资建议或业务承诺。业务规则与产品信息如有变更，以广发证券官方最新发布为准。</p>
+    <p class="footer__copy">© 广发证券股份有限公司</p>
+  </div>
+</footer>
+
+<script src="./assets/js/main.js"></script>
+</body>
+</html>
